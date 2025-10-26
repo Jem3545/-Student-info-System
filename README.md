@@ -1,6 +1,8 @@
-# Simple Student Information System (Python)
+# Student Information System (Python)
 
-Run the system:
+Hot to Run??
+
+Go to Terminal andRun the system:
 ```bash
 python -m src.main
 ```
